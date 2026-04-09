@@ -1,0 +1,20 @@
+{
+  "overview": "A modern, responsive Construction Management System dashboard with login, materials tracking, expense management, and alerts — all with dummy data for instant use.",
+  "features": [
+    "Login page with session persistence",
+    "Materials management: add, view, edit, delete, search",
+    "Expense tracking with monthly summary",
+    "Alerts system with unread badge and color-coded types",
+    "Responsive sidebar navigation with mobile hamburger menu"
+  ],
+  "category": "productivity",
+  "tags": [
+    "construction",
+    "dashboard",
+    "management",
+    "materials",
+    "expenses",
+    "alerts"
+  ],
+  "last_updated": "2026-04-09T11:04:27.893Z"
+}
